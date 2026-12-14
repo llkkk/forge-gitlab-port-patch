@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitLab provider port patch",
+    "description": "Trial patch for the GitLab provider: serve self-managed GitLab hosts whose merge request URLs carry a port by calling glab with the port-less hostname."
+  }
+}

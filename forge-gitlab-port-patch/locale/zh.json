@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "GitLab 提供方端口补丁",
+    "description": "GitLab 提供方的试用补丁：对 Web URL 带端口的自建 GitLab 主机，用不带端口的 glab hostname 调用接口，使合并请求状态可同步。"
+  }
+}

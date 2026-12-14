@@ -1,0 +1,13 @@
+# Trial patch bundle: insert a GitLab provider row backed by the patched
+# provider package (@local/dsh-forge-gitlab-patched, in ../forge-gitlab-patched).
+# The forge registry allows only one provider per forge family, so the shipped
+# forge-gitlab row is disabled in the profile patch (disabled: true) while this
+# bundle is installed. Hosts below mirrors the saved list for the shipped row;
+# the Plugins-page host editor edits the disabled shipped row, so change hosts
+# here (then remove + reinstall this bundle) while the trial is active.
+- insert:
+    - id: forge-gitlab-patched
+      name: '@local/dsh-forge-gitlab-patched'
+      config:
+        hosts:
+          - gitlab.egova.com.cn
